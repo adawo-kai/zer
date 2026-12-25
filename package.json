@@ -1,0 +1,12 @@
+{
+  "name": "zer",
+  "private": true,
+  "version": "4.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && node serve.mjs"
+  },
+  "dependencies": { "@fontsource-variable/golos-text": "^5.3.1" },
+  "devDependencies": { "playwright-core": "^1.66.1" }
+}
