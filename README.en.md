@@ -4,6 +4,8 @@
 
 **A clothing store where the pieces are alive: they hang on a golden rail, sway, and wake up under your cursor.**
 
+[**Open the store**](https://zer-shop.vercel.app/en/) · [Русская версия](https://zer-shop.vercel.app)
+
 [Русский](README.md) · English
 
 ![The rail: a tie unrolls, a briefcase opens, a belt drops, a bow tie flies](docs/rail.webp)
